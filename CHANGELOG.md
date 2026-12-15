@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.25.3](https://github.com/try-loopers/loopers-oss/compare/v2.25.2...v2.25.3) (2026-12-15)
+
+
+### Bug Fixes
+
+* **ci:** pin Go 1.26.12 and bump golang.org/x/net to v0.65.0 for GO-2026-7052 ([9eda9ea](https://github.com/try-loopers/loopers-oss/commit/9eda9ead802128bf12b6aa9d21d60d458e2fc263))
+* **ci:** pin Go 1.26.12 and bump golang.org/x/net to v0.65.0 for GO-2026-7052 ([7945e9e](https://github.com/try-loopers/loopers-oss/commit/7945e9e66226247e5968a087b24699bc86b1f1f2))
+
 ## [2.25.2](https://github.com/try-loopers/loopers-oss/compare/v2.25.1...v2.25.2) (2026-11-20)
 
 
